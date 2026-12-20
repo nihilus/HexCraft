@@ -1,0 +1,10 @@
+EXPORTS
+    XWF_GetItemSize
+    XWF_Read
+    XWF_Write
+    XWF_GetItemName
+    XWF_OpenItem
+    XWF_Close
+    XWF_GetSelectedItems
+    XWF_OutputMessage
+    XWF_ReportCell

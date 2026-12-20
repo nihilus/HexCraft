@@ -1,0 +1,13 @@
+[package]
+name = "wine-xwf-shim"
+version = "0.1.0"
+edition = "2024"
+description = "Run a native Windows X-Tension DLL under Wine, forwarding XWF_* host calls to HexCraft over JSON on stdin/stdout"
+publish = false
+
+[[bin]]
+name = "wine-xwf-shim"
+path = "src/main.rs"
+
+# Standalone crate: this is deliberately not part of the HexCraft package.
+[workspace]

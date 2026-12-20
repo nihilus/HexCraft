@@ -1,0 +1,26 @@
+[package]
+name = "hexcraft"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.37"
+rfd = "0.14"
+arboard = "3.7"
+crc32fast = "1"
+md-5 = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+bzip2 = "0.6.1"
+ruzstd = "0.9.1"
+lzma-rs = "0.3.0"
+lz4_flex = "0.14.2"
+lzfse_rust = "0.2.1"
+
+[build-dependencies]
+winresource = "0.1"
+
+[lints.clippy]
+# Satisfying these means reshaping parsers that work; revisit when one is touched.
+too_many_arguments = "allow"
+type_complexity = "allow"
