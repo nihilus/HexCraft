@@ -1,0 +1,13 @@
+[package]
+name = "sample-xtension"
+version = "0.1.0"
+edition = "2024"
+description = "Sample X-Tension for the wine-xwf-shim"
+publish = false
+
+[lib]
+name = "sample_plugin"
+crate-type = ["cdylib"]
+
+# Standalone crate: not a member of the shim's workspace.
+[workspace]

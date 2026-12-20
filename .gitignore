@@ -1,0 +1,7 @@
+/target
+/tools/wine-xwf-shim/target
+/tools/wine-xwf-shim/host-reference/__pycache__/
+
+# Python tooling caches
+__pycache__/
+*.pyc

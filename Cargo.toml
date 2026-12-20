@@ -1,0 +1,41 @@
+[package]
+name = "hexcraft"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.37"
+rfd = "0.14"
+arboard = "3.7"
+crc32fast = "1"
+md-5 = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+bzip2 = "0.6.1"
+ruzstd = "0.9.1"
+lzma-rs = "0.3.0"
+lz4_flex = "0.14.2"
+lzfse_rust = "0.2.1"
+# IMAP client (src/imap.rs): ring provider only, no aws-lc-rs/cmake.
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+webpki-roots = "1"
+# SQLite engine for read-only custom queries (src/sqlite.rs query section):
+# bundled amalgamation (version-pinned, no system libsqlite3), serialize for
+# in-memory deserialize of the parsed image, hooks for the authorizer.
+rusqlite = { version = "0.31", default-features = false, features = ["bundled", "hooks", "serialize"] }
+
+[target.'cfg(unix)'.dependencies]
+# statvfs free-space probe for the load-ready preflight; already locked transitively.
+libc = "0.2"
+
+[dev-dependencies]
+# The IMAP mock server in tests/imap.rs terminates TLS with rustls.
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+
+[build-dependencies]
+winresource = "0.1"
+
+[lints.clippy]
+# Satisfying these means reshaping parsers that work; revisit when one is touched.
+too_many_arguments = "allow"
+type_complexity = "allow"

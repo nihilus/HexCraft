@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HexCraft"><title>HexCraft</title>
+<!-- docs/icon.svg without its fine detail, for 64 px and below. -->
+<defs><clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath><clipPath id="abdomen"><ellipse cx="45" cy="46" rx="16" ry="20" transform="rotate(-40 45 46)"/></clipPath></defs>
+<g clip-path="url(#tile)">
+<rect width="64" height="64" fill="#2b3a67"/>
+<g fill="#eee9dc" stroke="#0b0b0b" stroke-width="3">
+<ellipse cx="49" cy="18" rx="16" ry="9" transform="rotate(-48 49 18)"/>
+<ellipse cx="45" cy="46" rx="16" ry="20" transform="rotate(-40 45 46)"/>
+</g>
+<g clip-path="url(#abdomen)" fill="none" stroke="#0b0b0b" stroke-width="8">
+<path d="M34 31 Q54 41 70 32"/>
+<path d="M32 49 Q53 60 72 49"/>
+</g>
+<path d="M26 22 C38 22 45 30 44 40 C43 51 33 62 26 62 C19 62 9 51 8 40 C7 30 14 22 26 22 Z" fill="#eee9dc" stroke="#0b0b0b" stroke-width="3.5"/>
+<g fill="#0b0b0b">
+<ellipse cx="16.5" cy="39" rx="6" ry="10.5" transform="rotate(-18 16.5 39)"/>
+<ellipse cx="35.5" cy="39" rx="6" ry="10.5" transform="rotate(18 35.5 39)"/>
+<ellipse cx="26" cy="55" rx="4" ry="2.5"/>
+</g>
+<g fill="#eee9dc"><circle cx="17" cy="34.5" r="2.5"/><circle cx="34" cy="34.5" r="2.5"/></g>
+<g fill="none" stroke-linecap="round">
+<path d="M21 26 Q19 10 9 11 M31 26 Q29 9 40 7" stroke="#0b0b0b" stroke-width="7.5"/>
+<path d="M21 26 Q19 10 9 11 M31 26 Q29 9 40 7" stroke="#eee9dc" stroke-width="3"/>
+</g>
+<g fill="#eee9dc" stroke="#0b0b0b" stroke-width="2.5"><circle cx="9" cy="11" r="4"/><circle cx="40" cy="7" r="4"/></g>
+</g></svg>
